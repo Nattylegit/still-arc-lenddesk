@@ -1,0 +1,7 @@
+.env
+.env.*
+.git
+recovered_frontend
+__pycache__
+tests
+backups
